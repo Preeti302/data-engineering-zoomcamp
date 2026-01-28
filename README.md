@@ -14,7 +14,7 @@ Analyze the data using SQL
 
 Re-run everything easily after shutdowns or on a new machine
 
-##Project Goal
+## Project Goal
 
 Build a self-contained local setup that:
 
